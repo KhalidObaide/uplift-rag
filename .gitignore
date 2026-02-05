@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Internal build plan / SRS
+RAG_Benchmark_Build_Plan.md
+
+# Corpus is fetched, not committed (see scripts/fetch_corpus.py)
+/data/*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
