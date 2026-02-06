@@ -1,5 +1,7 @@
 # Retrieval Uplift — a RAG benchmark
 
+[![CI](https://github.com/KhalidObaide/uplift-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/KhalidObaide/uplift-rag/actions/workflows/ci.yml)
+
 **How much does a language model's answer quality improve when it can retrieve
 from a corpus, versus when it cannot?** That "with-retrieval minus
 without-retrieval" accuracy gap is the **uplift** — the single number this
