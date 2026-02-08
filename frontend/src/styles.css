@@ -227,6 +227,7 @@ tbody tr:hover { background: var(--panel); }
 td.q { font-weight: 500; max-width: 260px; }
 td.a { color: var(--muted); max-width: 220px; }
 td.src { color: var(--cold); font-size: 13px; }
+td.score { font-variant-numeric: tabular-nums; color: var(--muted); text-align: right; }
 td.mark { text-align: center; font-weight: 700; font-size: 16px; }
 td.mark.ok { color: var(--warm); }
 td.mark.no { color: var(--danger); }

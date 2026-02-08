@@ -13,6 +13,7 @@ export interface EvalRow {
   open_book: string;
   open_ok: boolean;
   top_source: string | null;
+  top_score: number | null;
 }
 
 export interface EvalResult {

@@ -130,6 +130,7 @@ function Results({ result }: { result: EvalResult }) {
               <th>RAG answer</th>
               <th></th>
               <th>Top source</th>
+              <th>Match</th>
             </tr>
           </thead>
           <tbody>
@@ -141,6 +142,7 @@ function Results({ result }: { result: EvalResult }) {
                 <td className="a">{row.open_book}</td>
                 <td className={`mark ${row.open_ok ? "ok" : "no"}`}>{row.open_ok ? "✓" : "✗"}</td>
                 <td className="src">{row.top_source}</td>
+                <td className="score">{row.top_score?.toFixed(2) ?? "—"}</td>
               </tr>
             ))}
           </tbody>

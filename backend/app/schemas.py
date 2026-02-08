@@ -29,6 +29,7 @@ class EvalRow(BaseModel):
     open_book: str
     open_ok: bool
     top_source: str | None
+    top_score: float | None
 
 
 class EvalResult(BaseModel):

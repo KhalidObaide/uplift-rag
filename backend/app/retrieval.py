@@ -12,15 +12,15 @@ def retrieve(query: str, k: int | None = None) -> list[dict]:
         with conn.cursor() as cur:
             cur.execute(
                 """
-                SELECT source, content
+                SELECT source, content, 1 - (embedding <=> %s::vector) AS score
                 FROM chunks
                 ORDER BY embedding <=> %s::vector
                 LIMIT %s
                 """,
-                (qvec, k),
+                (qvec, qvec, k),
             )
             rows = cur.fetchall()
     finally:
         conn.close()
 
-    return [{"source": source, "content": content} for source, content in rows]
+    return [{"source": source, "content": content, "score": float(score)} for source, content, score in rows]

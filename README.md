@@ -180,7 +180,10 @@ wrong.
 - **Naive top-k retrieval.** A couple of benchmark answers exist in the corpus but
   rank outside the top-4 chunks, so open-book still says "I don't know." This is
   the honest behavior of single-vector top-k — a reranker or hybrid
-  (keyword + vector) search would recover them.
+  (keyword + vector) search would recover them. The dashboard's **match score**
+  (cosine similarity of the top chunk) surfaces this: a miss often still retrieves
+  the *right source article* at a respectable score, yet the specific fact lives in
+  a different passage than the one top-k pulled — precisely the gap a reranker closes.
 - **Single-passage only.** Questions needing aggregation/counting across articles
   are out of scope by design (rule 4).
 - **Hand-written benchmark.** ~10 verified Q&A pairs to start; these could be

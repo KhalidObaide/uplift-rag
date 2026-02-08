@@ -45,6 +45,7 @@ def run_evaluation() -> dict:
                 "open_book": open_answer,
                 "open_ok": open_correct,
                 "top_source": chunks[0]["source"] if chunks else None,
+                "top_score": round(chunks[0]["score"], 3) if chunks else None,
             }
         )
 
